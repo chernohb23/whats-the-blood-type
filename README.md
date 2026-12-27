@@ -1,6 +1,6 @@
 # What's The Blood Type?
 
-A small browser game made with HTML, CSS, and vanilla JavaScript. Identify a blood sample's ABO and Rh type by watching how it reacts with Anti-A, Anti-B, and Anti-Rh antibodies.
+A small browser game built while learning HTML, CSS, and JavaScript. Identify a blood sample's ABO and Rh type by watching how it reacts with Anti-A, Anti-B, and Anti-Rh antibodies.
 
 ## Run the game
 
