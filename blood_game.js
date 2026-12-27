@@ -371,4 +371,3 @@ button_o_minus.addEventListener("click", function(){
     }
 })
 button_again.addEventListener("click", again)
-
